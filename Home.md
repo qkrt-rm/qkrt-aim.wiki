@@ -29,12 +29,7 @@ Concepts pages teach the theory. Read them in order if you're new:
 
 Our Code pages document what we actually built. Start with (Documents to come soon), then dive into whichever package you're working on:
 
-1. [sentry_bringup](https://github.com/qkrt-rm/qkrt-nav/wiki/sentry_bringup): launch files, laser merger, cmd_vel gimbal rotator
-1. [sentry_communication](https://github.com/qkrt-rm/qkrt-nav/wiki/sentry_communication): the serial bridge to the MCB (comm_hub.py)
-1. [sentry_description](https://github.com/qkrt-rm/qkrt-nav/wiki/sentry_description): URDF/Xacro model, meshes, RViz configs, Gazebo worlds
-1. [sentry_localization](https://github.com/qkrt-rm/qkrt-nav/wiki/sentry_localization): EKF, SLAM, AMCL, maps
-1. [sentry_navigation](https://github.com/qkrt-rm/qkrt-nav/wiki/sentry_navigation): Nav2 configs, behavior trees, mission logic
-1. [omni_pursuit_controller](https://github.com/qkrt-rm/qkrt-nav/wiki/omni_pursuit_controller): our custom Nav2 controller plugin (C++)
+1. Code to come soon
 
 Each concept page links to the code that implements it, and each code page links back to the theory.
 
