@@ -2,7 +2,7 @@
 
 Welcome to the Auto-Aim sub-team! Our goal is to implement a failsafe autonomous aiming system for the sentry robot. This wiki teaches you how we do that, first at a conceptual level and then file-by-file in our actual code.
 
-This wiki started as the 26/27 team leader (Avery's) notes from the Udemy course he took to properly understand how everything works and QKRT co-captain (Noah's) documents from the Auto-Nav GitWiki. Please contact them with any questions and concerns about this guide.
+This wiki started as the 26/27 team leader (Avery's) notes from the Udemy course he took to properly understand how everything works, QKRT co-captain (Ethan's) provided code from previous years, and QKRT co-captain (Noah's) documents from the Auto-Nav GitWiki. Please contact them with any questions and concerns about this guide.
 
 # How this wiki is organized
 
