@@ -22,7 +22,6 @@ Tutorials get you writing code. Each one walks you through creating a workspace,
 Concepts pages teach the theory. Read them in order if you're new:
 
 1. [ROS2 Basics](https://github.com/qkrt-rm/qkrt-nav/wiki/ROS2-Basics): what ROS2 is, workspaces, colcon, sourcing, nodes/topics, debugging commands
-1. [Sensing (Interoceptive and Exteroceptive)](https://github.com/qkrt-rm/qkrt-nav/wiki/Interoceptive-and-Exteroceptive-Sensing): odometry, mecanum kinematics, the IMU, lidar and cameras
 1. [Full Stack Overview](https://github.com/qkrt-rm/qkrt-nav/wiki/Full-Stack-Overview): the whole pipeline, end to end
 
 Our Code pages document what we actually built. Start with [System Architecture](https://github.com/qkrt-rm/qkrt-nav/wiki/System-Architecture) (the pipeline, topic map, and TF tree), then dive into whichever package you're working on:
@@ -45,13 +44,13 @@ Hardware & Status pages cover the practical side:
 # What lives in the README instead
 
 ***
-The [README](https://github.com/qkrt-rm/qkrt-nav#readme) at the root of the repo holds only what changes with the code and must be versioned with it: current status, the hardware sign-verification checklist, known bugs, and the TODO list. If you're about to touch the physical robot, read the README first. Seriously.
+The [README](https://github.com/qkrt-rm/qkrt-aim#readme) at the root of the repo holds only what changes with the code and must be versioned with it: current status, the hardware sign-verification checklist, known bugs, and the TODO list. If you're about to touch the physical robot, read the README first. Seriously.
 
 # More resources
 
 There are not many coding examples here for each of the topics. All the coding examples this guide is based on live here, organized similarly to this wiki:
 
-https://github.com/AntoBrandi/Self-Driving-and-ROS-2-Learn-by-Doing-Plan-Navigation
+(Documents to come soon)
 
 You may have to dig to find more information.
 
