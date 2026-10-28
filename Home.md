@@ -2,7 +2,7 @@
 
 Welcome to the Auto-Aim sub-team! Our goal is to implement a failsafe autonomous aiming system for the sentry robot. This wiki teaches you how we do that, first at a conceptual level and then file-by-file in our actual code.
 
-This wiki started as the 25/26 team leader (Avery's) notes from the Udemy course he took to properly understand how everything works and QKRT captain (Noah's) documents from the Auto-Nav GitWiki. Please contact them with any questions and concerns about this guide.
+This wiki started as the 25/26 team leader (Avery's) notes from the Udemy course he took to properly understand how everything works and QKRT co-captain (Noah's) documents from the Auto-Nav GitWiki. Please contact them with any questions and concerns about this guide.
 
 See [Future Ideas](https://github.com/qkrt-rm/qkrt-nav/wiki/Future-Ideas) to see our goals for this year and the coming years.
 
@@ -22,14 +22,7 @@ Tutorials get you writing code. Each one walks you through creating a workspace,
 Concepts pages teach the theory. Read them in order if you're new:
 
 1. [ROS2 Basics](https://github.com/qkrt-rm/qkrt-nav/wiki/ROS2-Basics): what ROS2 is, workspaces, colcon, sourcing, nodes/topics, debugging commands
-1. [TF, URDF and Gazebo](https://github.com/qkrt-rm/qkrt-nav/wiki/TF,-URDF-and-Gazebo): frames, transforms, the robot model, simulation
-1. [Path Planning](https://github.com/qkrt-rm/qkrt-nav/wiki/Path-Planning): maps, graphs, occupancy grids, A*/Dijkstra
-1. [Path Execution](https://github.com/qkrt-rm/qkrt-nav/wiki/Path-Execution): the execution loop, PID, DWA/DWB motion planners
-1. [Costmaps and Obstacle Avoidance](https://github.com/qkrt-rm/qkrt-nav/wiki/Costmaps-and-Obstacle-Avoidance): costmaps and their layers
 1. [Sensing (Interoceptive and Exteroceptive)](https://github.com/qkrt-rm/qkrt-nav/wiki/Interoceptive-and-Exteroceptive-Sensing): odometry, mecanum kinematics, the IMU, lidar and cameras
-1. [Localization](https://github.com/qkrt-rm/qkrt-nav/wiki/Localization): reference frames, transformation theory, AMCL
-1. [Behavior Trees](https://github.com/qkrt-rm/qkrt-nav/wiki/Behavior-Trees): BT nodes, ticks, ports, blackboards, the BT navigator
-1. [Nav2 Architecture](https://github.com/qkrt-rm/qkrt-nav/wiki/Nav2-Architecture): lifecycle nodes, the map server, QoS, servers and plugins
 1. [Full Stack Overview](https://github.com/qkrt-rm/qkrt-nav/wiki/Full-Stack-Overview): the whole pipeline, end to end
 
 Our Code pages document what we actually built. Start with [System Architecture](https://github.com/qkrt-rm/qkrt-nav/wiki/System-Architecture) (the pipeline, topic map, and TF tree), then dive into whichever package you're working on:
