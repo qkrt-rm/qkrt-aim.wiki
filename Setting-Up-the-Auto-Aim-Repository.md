@@ -2,14 +2,14 @@
 To download our repository, you must **clone** it using Git. The command is `git clone /link-to-repository.git. Ours is:
 
 ```bash
-git clone https://github.com/qkrt-rm/qkrt-nav.git
+git clone https://github.com/qkrt-rm/qkrt-aim.git
 ```
 Our repo should now be downloading from the internet. 
 
 ## Installing Dependencies
 Now, enter the directory upon completion with **cd /folder_path** (change directory):
 ```bash
-cd qkrt-nav
+cd qkrt-aim
 ```
 
 What we're going to do is install a tool called **Rosdep**. We will use this tool to search through the `qkrt-nav` workspace to find all the dependencies that we use and to install them locally on your machine. Install rosdep (once):
