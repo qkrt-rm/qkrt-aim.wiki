@@ -12,9 +12,13 @@ Environment Setup gets you a Linux machine to work on. Start here if you're new:
 1. [ROS2 & Git Installation](https://github.com/qkrt-rm/qkrt-nav/wiki/ROS2-&-Git-Installation): installing ROS2 and Git on Ubuntu
 1. [Setting Up the Auto-Aim Repository](https://github.com/qkrt-rm/qkrt-nav/wiki/Setting-Up-the-AutoNav-Repository): setting up our codebase and installing necessary dependencies
 
+The following two tutorials provide an overview on some programming basics required for writing code for the robot. The C++ tutorial provides a reference for how to write code and the GitHub tutorial provides a reference on how the code will be saved and accessed. You will learn both of these best through practice over time.
+
+1. [Git and GitHub Tutorial](Git-and-GitHub-Tutorial)
+1. [C++ Tutorial](C++-Tutorial)
+
 Tutorials get you writing code. Each one walks you through creating a workspace, a package, and a working publisher/subscriber pair. Pick your language:
 
-1. [Git and GitHub](Git-and-GitHub)
 1. [ROS2 Tutorial (Python)](https://github.com/qkrt-rm/qkrt-nav/wiki/ROS2-Tutorial-(Python))
 1. [ROS2 Tutorial (C++)](https://github.com/qkrt-rm/qkrt-nav/wiki/ROS2-Tutorial-(C++))
 
