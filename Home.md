@@ -14,6 +14,7 @@ Environment Setup gets you a Linux machine to work on. Start here if you're new:
 
 Tutorials get you writing code. Each one walks you through creating a workspace, a package, and a working publisher/subscriber pair. Pick your language:
 
+1. [Git and GitHub](Git-and-GitHub)
 1. [ROS2 Tutorial (Python)](https://github.com/qkrt-rm/qkrt-nav/wiki/ROS2-Tutorial-(Python))
 1. [ROS2 Tutorial (C++)](https://github.com/qkrt-rm/qkrt-nav/wiki/ROS2-Tutorial-(C++))
 
