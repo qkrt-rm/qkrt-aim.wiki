@@ -58,4 +58,4 @@ You may have to dig to find more information.
 
 Figures marked (borrowed) were taken from the Udemy course materials and are copyrighted by their original authors; they are reproduced here for internal educational use. The originals can be found in this Google Drive folder:
 
-https://drive.google.com/drive/folders/1Ac334C9GRzpmB9dQyl0CDKbpv_og1yDF
+(Documents to come soon)
