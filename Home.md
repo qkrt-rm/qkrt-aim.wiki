@@ -24,7 +24,7 @@ Concepts pages teach the theory. Read them in order if you're new:
 1. [ROS2 Basics](https://github.com/qkrt-rm/qkrt-nav/wiki/ROS2-Basics): what ROS2 is, workspaces, colcon, sourcing, nodes/topics, debugging commands
 1. [Full Stack Overview](https://github.com/qkrt-rm/qkrt-nav/wiki/Full-Stack-Overview): the whole pipeline, end to end
 
-Our Code pages document what we actually built. Start with [System Architecture](https://github.com/qkrt-rm/qkrt-aim/wiki/System-Architecture) (the pipeline, topic map, and TF tree), then dive into whichever package you're working on:
+Our Code pages document what we actually built. Start with (Documents to come soon), then dive into whichever package you're working on:
 
 1. [sentry_bringup](https://github.com/qkrt-rm/qkrt-nav/wiki/sentry_bringup): launch files, laser merger, cmd_vel gimbal rotator
 1. [sentry_communication](https://github.com/qkrt-rm/qkrt-nav/wiki/sentry_communication): the serial bridge to the MCB (comm_hub.py)
