@@ -4,8 +4,6 @@ Welcome to the Auto-Aim sub-team! Our goal is to implement a failsafe autonomous
 
 This wiki started as the 26/27 team leader (Avery's) notes from the Udemy course he took to properly understand how everything works and QKRT co-captain (Noah's) documents from the Auto-Nav GitWiki. Please contact them with any questions and concerns about this guide.
 
-See [Future Ideas](https://github.com/qkrt-rm/qkrt-nav/wiki/Future-Ideas) to see our goals for this year and the coming years.
-
 # How this wiki is organized
 
 Environment Setup gets you a Linux machine to work on. Start here if you're new:
